@@ -290,3 +290,22 @@ h2 {
     flex-direction: row;
   }
 }
+
+/* Collaborators list */
+.collaborators-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.collaborators-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+}
+
+.collaborator-role {
+  color: var(--text-secondary);
+}
