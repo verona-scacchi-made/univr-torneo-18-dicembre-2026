@@ -28,7 +28,7 @@
     </header>
 
     <main>
-      <!-- EDIT: DATE, TIME & VENUE -->
+      <!-- EDIT: DATE, TIME, DETAILS & VENUE -->
       <section class="info-card" aria-label="Informazioni principali sull'evento">
         <dl class="info-list">
           <div class="info-row">
@@ -36,9 +36,34 @@
             <dd>Venerdì 18 dicembre 2026, 15:00 - 18:30</dd>
           </div>
 
+          <!-- EDIT: REGISTRATION LINK -->
           <div class="info-row">
-            <dt>Ingresso</dt>
-            <dd>Gratuito, iscrizione obbligatoria fino ad esaurimento posti</dd>
+            <dt>Ingresso e iscrizione</dt>
+            <dd>
+              <span class="venue-address">Ingresso gratuito. Iscrizione obbligatoria fino ad esaurimento posti.</span>
+              <a
+                class="btn btn-primary btn-maps"
+                href="https://forms.gle/iNoCGuYkL92SU135A"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1s-2.4.84-2.82 2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2zm-7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm-2 14-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/>
+                </svg>
+                Iscriviti al torneo
+              </a>
+            </dd>
+          </div>
+
+          <div class="info-row">
+            <dt>Livello</dt>
+            <dd>Aperto a tutti (principianti ed esperti)</dd>
+          </div>
+
+          <!-- EDIT: FORMAT -->
+          <div class="info-row">
+            <dt>Formato</dt>
+            <dd>Rapid 10+2 (10 min + 2 sec a mossa)</dd>
           </div>
 
           <div class="info-row">
@@ -51,7 +76,7 @@
             <dd>
               <span class="venue-address">37100Lab, Via Marchi 12, 37135 Verona</span>
               <a
-                class="btn btn-primary btn-maps"
+                class="btn btn-secondary btn-maps"
                 href="https://www.google.com/maps/search/?api=1&amp;query=37100Lab+Via+Marchi+12+37135+Verona"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -66,45 +91,61 @@
         </dl>
       </section>
 
-      <section class="section" aria-labelledby="heading-dettagli">
-        <h2 id="heading-dettagli">Dettagli utili</h2>
+      <!-- EDIT: DIRECTIONS VIDEO -->
+      <section class="section" aria-labelledby="heading-raggiungerci">
+        <h2 id="heading-raggiungerci">Come raggiungerci</h2>
         <dl class="details-list">
           <div class="details-row">
-            <dt>Livello</dt>
-            <dd>Aperto a tutti (principianti ed esperti)</dd>
-          </div>
-
-          <!-- EDIT: FORMAT -->
-          <div class="details-row">
-            <dt>Formato</dt>
-            <dd>Rapid 10+2 (10 min + 2 sec a mossa)</dd>
+            <dt>Video indicazioni</dt>
+            <dd>
+              <!-- TODO: AGGIUNGI LINK VIDEO YOUTUBE (elimina la riga sotto e decommenta il blocco pulsante) -->
+              <span class="venue-address">Video con le indicazioni disponibile a breve.</span>
+              <!--
+              <span class="venue-address">Guarda il breve video per trovare facilmente l'ingresso del 37100Lab.</span>
+              <a
+                class="btn btn-secondary btn-maps"
+                href="https://youtu.be/INSERISCI_ID_VIDEO"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                </svg>
+                Guarda il video su YouTube
+              </a>
+              -->
+            </dd>
           </div>
         </dl>
       </section>
 
-      <section class="section" aria-labelledby="heading-faq">
-        <h2 id="heading-faq">Domande rapide</h2>
-        <div class="faq-list">
-          <!-- faq 1 -->
-          <details class="faq-item">
-            <summary>Devo iscrivermi prima?</summary>
-            <p>Sì, l'iscrizione è obbligatoria fino ad esaurimento posti.</p>
-          </details>
+      <!-- EDIT: CHESS CLOCK APP -->
+      <section class="section" aria-labelledby="heading-orologio">
+        <h2 id="heading-orologio">Applicazione orologio (Chess Clock)</h2>
+        <div class="social-actions">
+          <a
+            class="btn btn-secondary"
+            href="https://play.google.com/store/apps/details?id=com.chess.clock"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+            </svg>
+            Android
+          </a>
 
-          <!-- faq 2 -->
-          <details class="faq-item">
-            <summary>Posso partecipare se sono principiante?</summary>
-            <p>Sì, il torneo è aperto a giocatori di ogni livello.</p>
-          </details>
-
-          <!-- faq 3 -->
-          <details class="faq-item">
-            <summary>Dove trovo gli ultimi aggiornamenti?</summary>
-            <p class="faq-links">
-              <span>Instagram: <a href="https://instagram.com/univr_scacchi" target="_blank" rel="noopener noreferrer">@univr_scacchi</a></span>
-              <span>Telegram: <a href="https://t.me/+ZgVtoFQ5tMRiZDc0" target="_blank" rel="noopener noreferrer">Canale Telegram</a></span>
-            </p>
-          </details>
+          <a
+            class="btn btn-secondary"
+            href="https://apps.apple.com/us/app/chess-clock-by-chess-com/id858039162"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+            </svg>
+            iOS
+          </a>
         </div>
       </section>
 
@@ -172,7 +213,56 @@
           <li>Università di Verona</li>
           <li>Germano Semprebon <span class="collaborator-role">(Movimento culturale San Martino)</span></li>
           <li>Matteo Volpi <span class="collaborator-role">(Delegato Provinciale FSI)</span></li>
+          <li>Manuel De Gregori <span class="collaborator-role">(Fondatore)</span></li>
         </ul>
+      </section>
+
+      <section class="section" aria-labelledby="heading-faq">
+        <h2 id="heading-faq">Domande rapide</h2>
+        <div class="faq-list">
+          <!-- faq 1 -->
+          <details class="faq-item">
+            <summary>Devo iscrivermi prima?</summary>
+            <p>
+              Sì, l'iscrizione è obbligatoria fino ad esaurimento posti: puoi compilare il
+              <a href="https://forms.gle/iNoCGuYkL92SU135A" target="_blank" rel="noopener noreferrer">form di iscrizione online</a>.
+            </p>
+          </details>
+
+          <!-- faq 2 -->
+          <details class="faq-item">
+            <summary>Posso iscrivermi se non sono uno studente UNIVR?</summary>
+            <p>
+              Possono iscriversi studenti ed ex studenti dell'università, studenti delle scuole superiori, studenti del conservatorio. <strong>Indicalo nel
+              form di iscrizione</strong>.
+              Per altre casistiche contatta l'organizzatore su
+              <a
+                href="https://wa.me/393249504984?text=Ciao%20Manuel%2C%20ti%20scrivo%20per%20il%20Torneo%20Scacchi%20UNIVR"
+                target="_blank"
+                rel="noopener noreferrer"
+              >WhatsApp (324 950 4984)</a>.
+            </p>
+          </details>
+
+          <!-- faq 3 -->
+          <details class="faq-item">
+            <summary>Posso partecipare se sono principiante?</summary>
+            <p>Sì, il torneo è aperto a giocatori di ogni livello.</p>
+          </details>
+
+          <!-- faq 4 -->
+          <details class="faq-item">
+            <summary>Ho altre domande o dubbi: chi posso contattare?</summary>
+            <p>
+              Per ulteriori chiarimenti o domande contatta l'organizzatore Manuel De Gregori su
+              <a
+                href="https://wa.me/393249504984?text=Ciao%20Manuel%2C%20ti%20scrivo%20per%20il%20Torneo%20Scacchi%20UNIVR"
+                target="_blank"
+                rel="noopener noreferrer"
+              >WhatsApp (324 950 4984)</a>.
+            </p>
+          </details>
+        </div>
       </section>
     </main>
 
